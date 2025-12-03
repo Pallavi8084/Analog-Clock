@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Analog Watch</title>
+</head>
+<body>
+    <button id="modeToggle" class="toggle-btn">🌙 Night Mode</button>
+
+    <div class="container">
+        <div class="clock">
+            <div  style="--clr: rgb(161, 95, 19); --ht: 120px; --wt: 9px;"class=" hand hour-hand" id="hour"><i></i></div>
+            <div style="--clr: rgb(156, 84, 36); --ht: 150px; --wt: 7px;"class="hand minute-hand" id="minute"><i></i></div>
+            <div style="--clr: rgb(146, 109, 66); --ht: 170px; --wt: 4px;"class="hand second-hand" id="second"><i></i></div> 
+        <span style="--k:1"><b>1</b></span>
+        <span style="--k:2"><b>2</b></span>
+        <span style="--k:3"><b>3</b></span>
+        <span style="--k:4"><b>4</b></span>
+        <span style="--k:5"><b>5</b></span>
+        <span style="--k:6"><b>6</b></span>
+        <span style="--k:7"><b>7</b></span>
+        <span style="--k:8"><b>8</b></span>
+        <span style="--k:9"><b>9</b></span>
+        <span style="--k:10"><b>10</b></span>
+        <span style="--k:11"><b>11</b></span>
+        <span style="--k:12"><b>12</b></span>
+        </div>
+        
+    </div>
+    <audio id="tickSound">
+    <source src="https://assets.mixkit.co/sfx/download/mixkit-clock-tick-1045.wav" type="audio/wav">
+</audio>
+
+    <script src="script.js"></script>
+    </body>
+</html>
