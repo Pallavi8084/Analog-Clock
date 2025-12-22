@@ -161,15 +161,59 @@ body.night {
     color: #2B221D;
 }
 
-/* --------------- Mobile Fix --------------- */
+/* ---------------- MOBILE RESPONSIVENESS ---------------- */
 
-@media (max-width: 600px) {
-    .toggle-btn {
-        top: 15px;
-        right: 15px;
-        padding: 10px 18px;
-        font-size: 0.9rem;
+/* Tablets & small laptops */
+@media (max-width: 900px) {
+    .clock {
+        width: 70vw;
+        height: 70vw;
+        max-width: 420px;
+        max-height: 420px;
     }
 }
+
+/* Mobile phones */
+@media (max-width: 600px) {
+    .clock {
+        width: 85vw;
+        height: 85vw;
+        max-width: 320px;
+        max-height: 320px;
+        border-width: 6px;
+        outline-width: 3px;
+    }
+
+    .container {
+        outline-width: 6px;
+        padding: 6px;
+    }
+
+    .clock span b {
+        font-size: 1.1rem;
+        height: 35px;
+        width: 35px;
+    }
+
+    .clock::before {
+        width: 7px;
+        height: 7px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 400px) {
+    .clock {
+        width: 90vw;
+        height: 90vw;
+        max-width: 280px;
+        max-height: 280px;
+    }
+
+    .clock span b {
+        font-size: 1rem;
+    }
+}
+
 
 
